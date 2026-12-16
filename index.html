@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -7,110 +8,38 @@
 
     <title>Stranger Things</title>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
 
-    <style>
-        body {
-            background-color: #101014;
-            color: white;
-        }
+   
+    <script type="importmap">
+    {
+      "imports": {
+        "@floating-ui/dom": "https://cdn.jsdelivr.net/npm/@floating-ui/dom@1.8.0/dist/floating-ui.dom.esm.min.js",
+        "vanilla-calendar-pro": "https://cdn.jsdelivr.net/npm/vanilla-calendar-pro@3.4.0/index.mjs"
+      }
+    }
+    </script>
 
-        .navbar {
-            background-color: #080808;
-        }
-
-        .navbar-brand {
-            color: #e50914;
-            font-weight: bold;
-        }
-
-        .navbar-brand:hover {
-            color: white;
-        }
-
-        .nav-link {
-            color: white;
-        }
-
-        .nav-link:hover {
-            color: #e50914;
-        }
-
-        .inicio {
-            background-color: #30080d;
-            padding: 100px 20px;
-            text-align: center;
-        }
-
-        .inicio h1 {
-            color: #e50914;
-            font-size: 55px;
-            font-weight: bold;
-        }
-
-        .inicio p {
-            font-size: 20px;
-        }
-
-        .titulo {
-            color: #e50914;
-            font-weight: bold;
-            margin-bottom: 25px;
-        }
-
-        .sobre {
-            padding: 60px 20px;
-        }
-
-        .personagens {
-            background-color: #19191f;
-            padding: 60px 20px;
-        }
-
-        .card {
-            background-color: #292930;
-            color: white;
-            border: 1px solid #e50914;
-            height: 100%;
-        }
-
-        .card-title {
-            color: #e50914;
-            font-weight: bold;
-        }
-
-        .mundo {
-            padding: 60px 20px;
-        }
-
-        .curiosidades {
-            background-color: #19191f;
-            padding: 60px 20px;
-        }
-
-        footer {
-            background-color: #080808;
-            padding: 25px;
-            text-align: center;
-        }
-
-        footer p {
-            margin: 0;
-        }
-    </style>
 </head>
 
-<body>
+<body class="bg-dark text-white">
 
-    <!-- MENU -->
-    <nav class="navbar navbar-expand-lg navbar-dark">
+  
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black">
         <div class="container">
 
-            <a class="navbar-brand" href="#">STRANGER THINGS</a>
+            <a class="navbar-brand fw-bold text-danger" href="#">
+                STRANGER THINGS
+            </a>
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
                 <span class="navbar-toggler-icon"></span>
+
             </button>
 
             <div class="collapse navbar-collapse" id="menu">
@@ -130,7 +59,7 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#mundo">Mundo Invertido</a>
+                        <a class="nav-link" href="#temporadas">Temporadas</a>
                     </li>
 
                     <li class="nav-item">
@@ -144,49 +73,53 @@
     </nav>
 
 
-    <!-- INÍCIO -->
-    <section class="inicio" id="inicio">
+   
+    <section id="inicio" class="container text-center py-5">
 
-        <div class="container">
+        <h1 class="display-2 fw-bold text-danger">
+            STRANGER THINGS
+        </h1>
 
-            <h1>STRANGER THINGS</h1>
+        <h4 class="text-secondary">
+            O mundo normal é apenas uma parte da história.
+        </h4>
 
-            <p>Amizade, mistério e aventuras em Hawkins.</p>
+        <p class="lead mt-4">
+            Uma série de mistério, ficção científica, aventura
+            e suspense que conquistou fãs no mundo inteiro.
+        </p>
 
-            <a href="#sobre" class="btn btn-danger mt-3">
-                Conheça a série
-            </a>
-
-        </div>
+        <a href="#sobre" class="btn btn-danger mt-3">
+            Conheça a série
+        </a>
 
     </section>
 
 
-    <!-- SOBRE A SÉRIE -->
-    <section class="sobre" id="sobre">
+    
+    <section id="sobre" class="bg-black py-5">
 
         <div class="container">
 
-            <h2 class="titulo text-center">Sobre a série</h2>
+            <h2 class="text-center text-danger mb-4">
+                Sobre a série
+            </h2>
 
-            <p>
-                Stranger Things é uma série de ficção científica,
-                suspense e aventura criada pelos irmãos Duffer.
-                A história acontece na cidade fictícia de Hawkins,
+            <p class="text-center">
+                Stranger Things é uma série criada pelos irmãos
+                Duffer e lançada pela Netflix em 2016.
+
+                A história acontece principalmente na cidade
+                fictícia de Hawkins, nos Estados Unidos,
                 durante a década de 1980.
-            </p>
 
-            <p>
                 Tudo começa quando um garoto chamado Will Byers
                 desaparece misteriosamente. Seus amigos começam
-                a procurá-lo e encontram uma garota com poderes
-                especiais chamada Eleven.
-            </p>
+                a procurá-lo e encontram uma menina com poderes
+                sobrenaturais chamada Eleven.
 
-            <p>
-                Durante a história, os personagens descobrem
-                experimentos secretos, criaturas assustadoras
-                e uma dimensão misteriosa conhecida como
+                A partir disso, eles descobrem a existência
+                de uma dimensão assustadora conhecida como
                 Mundo Invertido.
             </p>
 
@@ -195,93 +128,195 @@
     </section>
 
 
-    <!-- PERSONAGENS -->
-    <section class="personagens" id="personagens">
+    
+    <section id="personagens" class="container py-5">
+
+        <h2 class="text-center text-danger mb-5">
+            Personagens principais
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card bg-black text-white h-100">
+                    <div class="card-body text-center">
+
+                        <h4 class="text-danger">Eleven</h4>
+
+                        <p>
+                            Uma garota com poderes sobrenaturais
+                            que possui uma ligação com o
+                            Mundo Invertido.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card bg-black text-white h-100">
+                    <div class="card-body text-center">
+
+                        <h4 class="text-danger">Mike Wheeler</h4>
+
+                        <p>
+                            Um dos melhores amigos de Will e
+                            uma das principais lideranças
+                            do grupo.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card bg-black text-white h-100">
+                    <div class="card-body text-center">
+
+                        <h4 class="text-danger">Will Byers</h4>
+
+                        <p>
+                            Seu desaparecimento é o acontecimento
+                            que dá início à história da série.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card bg-black text-white h-100">
+                    <div class="card-body text-center">
+
+                        <h4 class="text-danger">Dustin Henderson</h4>
+
+                        <p>
+                            Inteligente e engraçado, é muito
+                            importante para o grupo de amigos.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card bg-black text-white h-100">
+                    <div class="card-body text-center">
+
+                        <h4 class="text-danger">Lucas Sinclair</h4>
+
+                        <p>
+                            Corajoso e inteligente, participa
+                            das aventuras ao lado dos amigos.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-4">
+                <div class="card bg-black text-white h-100">
+                    <div class="card-body text-center">
+
+                        <h4 class="text-danger">Max Mayfield</h4>
+
+                        <p>
+                            Uma garota independente que se junta
+                            ao grupo durante a segunda temporada.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+    <section id="temporadas" class="bg-black py-5">
 
         <div class="container">
 
-            <h2 class="titulo text-center">Personagens principais</h2>
+            <h2 class="text-center text-danger mb-5">
+                Temporadas
+            </h2>
 
             <div class="row g-4">
 
-                <div class="col-md-3">
+                <div class="col-md-4">
+                    <div class="border border-danger rounded p-4 h-100">
 
-                    <div class="card p-3">
+                        <h4>1ª Temporada</h4>
 
-                        <div class="card-body">
-
-                            <h5 class="card-title">Eleven</h5>
-
-                            <p class="card-text">
-                                Uma garota com poderes especiais
-                                que tenta descobrir mais sobre
-                                seu passado.
-                            </p>
-
-                        </div>
+                        <p>
+                            O desaparecimento de Will e a chegada
+                            de Eleven a Hawkins.
+                        </p>
 
                     </div>
-
                 </div>
 
 
-                <div class="col-md-3">
+                <div class="col-md-4">
+                    <div class="border border-danger rounded p-4 h-100">
 
-                    <div class="card p-3">
+                        <h4>2ª Temporada</h4>
 
-                        <div class="card-body">
-
-                            <h5 class="card-title">Mike Wheeler</h5>
-
-                            <p class="card-text">
-                                Um dos melhores amigos de Will.
-                                É corajoso e muito leal aos seus amigos.
-                            </p>
-
-                        </div>
+                        <p>
+                            Will continua conectado ao Mundo
+                            Invertido e novas ameaças aparecem.
+                        </p>
 
                     </div>
-
                 </div>
 
 
-                <div class="col-md-3">
+                <div class="col-md-4">
+                    <div class="border border-danger rounded p-4 h-100">
 
-                    <div class="card p-3">
+                        <h4>3ª Temporada</h4>
 
-                        <div class="card-body">
-
-                            <h5 class="card-title">Dustin Henderson</h5>
-
-                            <p class="card-text">
-                                Inteligente e engraçado, sempre
-                                ajuda o grupo a resolver os mistérios.
-                            </p>
-
-                        </div>
+                        <p>
+                            Os amigos enfrentam novos perigos
+                            enquanto Hawkins passa por mudanças.
+                        </p>
 
                     </div>
-
                 </div>
 
 
-                <div class="col-md-3">
+                <div class="col-md-4">
+                    <div class="border border-danger rounded p-4 h-100">
 
-                    <div class="card p-3">
+                        <h4>4ª Temporada</h4>
 
-                        <div class="card-body">
-
-                            <h5 class="card-title">Max Mayfield</h5>
-
-                            <p class="card-text">
-                                Uma garota independente, corajosa
-                                e que gosta de andar de skate.
-                            </p>
-
-                        </div>
+                        <p>
+                            Uma nova ameaça chamada Vecna
+                            coloca todos em perigo.
+                        </p>
 
                     </div>
+                </div>
 
+
+                <div class="col-md-4">
+                    <div class="border border-danger rounded p-4 h-100">
+
+                        <h4>5ª Temporada</h4>
+
+                        <p>
+                            A temporada final apresenta o
+                            confronto decisivo em Hawkins.
+                        </p>
+
+                    </div>
                 </div>
 
             </div>
@@ -291,101 +326,30 @@
     </section>
 
 
-    <!-- MUNDO INVERTIDO -->
-    <section class="mundo" id="mundo">
 
-        <div class="container">
+    <section id="curiosidades" class="container py-5">
 
-            <h2 class="titulo text-center">O Mundo Invertido</h2>
+        <h2 class="text-center text-danger mb-4">
+            Curiosidades
+        </h2>
 
-            <p>
-                O Mundo Invertido é uma dimensão misteriosa
-                que existe paralelamente ao mundo real.
-                Ele possui uma aparência sombria e abriga
-                criaturas perigosas.
-            </p>
+        <div class="list-group">
 
-            <p>
-                Essa dimensão está conectada à cidade de Hawkins
-                e é responsável por vários acontecimentos
-                estranhos durante a série.
-            </p>
+            <div class="list-group-item bg-black text-white">
+                A série é ambientada principalmente na década de 1980.
+            </div>
 
-        </div>
+            <div class="list-group-item bg-black text-white">
+                Seus criadores são conhecidos como irmãos Duffer.
+            </div>
 
-    </section>
+            <div class="list-group-item bg-black text-white">
+                A produção mistura ficção científica,
+                suspense e aventura.
+            </div>
 
-
-    <!-- CURIOSIDADES -->
-    <section class="curiosidades" id="curiosidades">
-
-        <div class="container">
-
-            <h2 class="titulo text-center">Curiosidades</h2>
-
-            <div class="row g-4">
-
-                <div class="col-md-4">
-
-                    <div class="card p-3">
-
-                        <div class="card-body">
-
-                            <h5 class="card-title">Anos 80</h5>
-
-                            <p>
-                                A série se passa na década de 1980
-                                e apresenta músicas, roupas e jogos
-                                dessa época.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-4">
-
-                    <div class="card p-3">
-
-                        <div class="card-body">
-
-                            <h5 class="card-title">Hawkins</h5>
-
-                            <p>
-                                Hawkins é uma cidade fictícia
-                                localizada no estado de Indiana,
-                                nos Estados Unidos.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-4">
-
-                    <div class="card p-3">
-
-                        <div class="card-body">
-
-                            <h5 class="card-title">Estreia</h5>
-
-                            <p>
-                                A primeira temporada da série
-                                estreou em 2016 na Netflix.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
+            <div class="list-group-item bg-black text-white">
+                A cidade de Hawkins é fictícia.
             </div>
 
         </div>
@@ -394,18 +358,43 @@
 
 
     <!-- RODAPÉ -->
-    <footer>
+    <footer class="bg-black border-top border-danger py-4">
 
-        <p>Projeto escolar sobre Stranger Things</p>
+        <div class="container text-center">
 
-        <p>Desenvolvido com HTML e Bootstrap</p>
+            <h4 class="text-danger mb-4">
+                Identificação da aluna
+            </h4>
+
+            <p class="mb-2">
+                <strong>Nome completo:</strong><br>
+                Isis Fabyanni Oliveira dos Santos
+            </p>
+
+            <p class="mb-3">
+                <strong>Matrícula:</strong><br>
+                20261174010080
+            </p>
+
+            <hr class="border-secondary">
+
+            <p class="text-secondary mb-0">
+                Trabalho de Autoria Web
+            </p>
+
+            <p class="text-secondary mb-0">
+                Site desenvolvido utilizando Bootstrap.
+            </p>
+
+        </div>
 
     </footer>
 
 
-    <!-- Bootstrap JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module"
+    src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.min.js"
+    integrity="sha384-3Yo3YCoxUQZoPH8he5dQIEAZ/k/vBTLYf1CFU5hE7GYPzQZu3dYpWvBwWKxN+HJZ"
+    crossorigin="anonymous"></script>
 
 </body>
-
 </html>
